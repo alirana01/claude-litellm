@@ -1,0 +1,27 @@
+# Build output
+/target/
+
+# Local configuration and credentials must never be committed.
+# (The real config lives in ~/.config/claude-litellm/, outside the repo.)
+config.json
+config.json.tmp
+*.local.json
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.token
+secrets*
+credentials*
+!src/credentials.rs
+
+# Claude Code per-project local settings
+.claude/settings.local.json
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
